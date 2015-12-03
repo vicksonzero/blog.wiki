@@ -1,7 +1,7 @@
 You are about to see the list of repositories that may interest you. Since github only organizes my repo list according to last modified, I figured out that I should probably arrange them according how much I want them to be seen. So if you stumbled upon this article, you are probably in good luck :3
 
 # Spotlight
- - https://github.com/vicksonzero/HideDotSeek
+ - https://github.com/vicksonzero/HideDotSeek (private)
  - https://github.com/vicksonzero/TyphoonTycoon
 
 
