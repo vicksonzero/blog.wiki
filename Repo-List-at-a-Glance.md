@@ -3,6 +3,7 @@ You are about to see the list of repositories that may interest you. Since githu
 # Spotlight
  - https://github.com/vicksonzero/HideDotSeek (private)
  - https://github.com/vicksonzero/TyphoonTycoon
+ - https://github.com/vicksonzero/CardMaker
 
 
 # Interesting
